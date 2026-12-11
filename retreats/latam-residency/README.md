@@ -1,11 +1,11 @@
-# LATAM Aligned Abundance Residency — staging
+# LATAM Aligned Abundance Residency staging
 
-Static, portable site for review on GitHub Pages. No AmpGrowth production changes. Copy this directory to /retreats/latam-residency/ when approved. All navigation and asset paths are relative. Remove noindex only on approved public launch.
+Static site for GitHub Pages review. No AmpGrowth production changes. Copy this directory to /retreats/latam-residency/ when approved. Relative assets and navigation. Remove noindex only when approved.
 
 - index.html: general landing page
-- single-male/index.html: complete single male experience
-- coming-soon/index.html?profile=male-relationship|single-female|female-relationship: shared placeholder with profile-aware interest form
-- style.css, survey.js: shared assets
-- photo-credits.html: illustrative Pexels images
+- single-male/, male-relationship/, single-female/, female-relationship/: full experience pages
+- coming-soon/: legacy compatibility redirect for previous links
+- style.css, survey.js: shared styles and survey
+- photo-credits.html: stock image sources
 
-Survey uses the same WhatsApp recipient as the November 2026 retreat. No database, automatic send, local persistence or payments. User must send the prepared message. The contact number is visible in JavaScript. Confirm recipient and currency before launch. Exact dates, accommodation, catering, group capacity and final costs are unconfirmed. Couples may request shared bedrooms. All images are illustrative, externally hosted and should be visually reviewed before production. No medical, financial or romantic outcome guarantees.
+Main and male pages use Cultivating Abundance; female pages use Manifesting Abundance. Photography is illustrative and selected for a young adult lifestyle; exact model ages are not verified. Survey uses the existing WhatsApp recipient; no database, automatic send, persistence or payment. Confirm currency, costs, capacity, properties, catering, dates and recipient before launch. Partners and friends are welcome to express interest. No financial, physical or romantic outcomes guaranteed.
