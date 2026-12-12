@@ -34,3 +34,5 @@ body{font-family:"Manrope Direct","Manrope","DM Sans",Arial,sans-serif}
 .dinner-copy p{max-width:460px;color:var(--muted)}
 @media(max-width:950px){.host-grid{grid-template-columns:1fr}.host-profile{grid-template-columns:minmax(180px,.65fr) minmax(0,1.35fr)}}
 @media(max-width:650px){.host-grid{gap:36px}.book-panel{grid-template-columns:minmax(110px,.7fr) minmax(0,1.3fr);gap:14px}.book-link{max-width:180px}.book-meta h3{font-size:25px}.host-profile{grid-template-columns:1fr}.host-portrait{max-width:280px;height:360px;justify-self:center}.dinner-grid{grid-template-columns:1fr}.dinner-photo img{height:300px}}
+
+.dinner-copy .photo-disclaimer{font-size:12px;line-height:1.5;color:var(--muted);margin:0;max-width:460px}
