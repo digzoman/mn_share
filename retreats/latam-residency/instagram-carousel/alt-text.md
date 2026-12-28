@@ -1,0 +1,10 @@
+# Instagram alt text — use in slide order
+
+1. Dark forest-green invitation reading “Who’s coming with me to Latin America?” and “LATAM Aligned Abundance Residency.” A stock photo shows friends relaxing outdoors. Planned January–March 2027; swipe for details.
+2. Cream card with an illustrative tropical villa: “Not a retreat. A way to live.” A shared home for growth-minded adults, space to work, explore and grow; come solo, with a friend or partner, for one week or longer. No property booked.
+3. Sage card with three illustrative photos: journaling, strength training and friends. Three pillars: cultivate abundance through goals, meditation and gratitude; strengthen your body with optional exercise and healthy living; connect deeply through confidence, communication and social circles.
+4. Four landscape photos for the proposed route: Tulum, Mexico in January; Medellín and Bogotá, Colombia in February; Santiago, Chile in March 2027. Exact dates depend on group interest.
+5. Sage card showing the flexible rhythm: optional morning yoga and meditation, planned self-serve brunch, time for individual work or exploration, planned shared dinners on most evenings, optional one-hour workshops and personal time. Participation is voluntary.
+6. Dark green card stating estimated $600 per person per week, currency and final price to be confirmed. Planned private bedroom, brunch and most evening dinners, optional group sessions and activities; flights, transportation, insurance and personal expenses or optional outings and meals out separate. Illustrative bedroom and food photos.
+7. Portrait of Muneer Nawab beside the cover of his book The Abundant Boss. The host is introduced as an entrepreneur, author, world traveller and student of personal development and meaningful connection.
+8. Coastal landscape over a dark green card: “Pick your path.” Visit ampgrowth.com/retreats/latam-residency/ and express interest through a short survey. It is not a booking or payment, and final plans will be agreed separately.
