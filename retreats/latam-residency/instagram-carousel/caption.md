@@ -4,7 +4,7 @@ I’m putting together a different kind of shared-living experience for growth-m
 
 Not a packed retreat schedule. A shared home, time for your own work and projects, optional morning movement and workshops, and the chance to build meaningful connections.
 
-📍 Planned route: Tulum in January, Medellín & Bogotá in February, Santiago in March 2027.
+📍 Planned residency window: January–May 2027. Initial route: Tulum in January, Medellín & Bogotá in February, Santiago in March. April–May locations and dates are not yet confirmed.
 
 Stay for a week or longer. The plan includes a private bedroom, self-serve brunch, shared dinners on most evenings and optional group wellness, social activities and workshops.
 
@@ -14,6 +14,6 @@ Come solo, with a friend or with your partner. If this feels aligned with the ki
 
 https://ampgrowth.com/retreats/latam-residency/
 
-This is an expression of interest only, not a booking, payment or commitment. Illustrative stock photos do not depict residency participants or booked accommodation.
+This is an expression of interest only, not a booking, payment or commitment. The cover is an AI-generated illustrative scene with fictional companions; other illustrative stock photos do not depict residency participants or booked accommodation.
 
 #AlignedAbundance #LATAMResidency #SharedLiving #PersonalGrowth #DigitalNomadLife
